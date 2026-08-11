@@ -1,0 +1,18 @@
+[project]
+name = "ComfyUI-GrokPromptEnhancer"
+description = "ComfyUI custom nodes that use the xAI Grok API to enhance prompts from a text brief + optional reference images."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = [
+    "openai>=1.40.0",
+    "Pillow>=10.0.0",
+    "numpy>=1.24.0",
+]
+
+[project.urls]
+Repository = "https://github.com/YOUR_USERNAME/ComfyUI-GrokPromptEnhancer"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "Grok Prompt Enhancer"
+Icon = ""
